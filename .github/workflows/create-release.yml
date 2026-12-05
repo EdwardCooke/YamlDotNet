@@ -9,6 +9,9 @@ on:
         description: Additional command line arguments
         required: false
 
+permissions:
+  contents: write
+
 jobs:
   release:
     name: Draft Release
